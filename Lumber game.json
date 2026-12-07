@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 287,
+    "build": 288,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -3131,6 +3131,432 @@
         "name": "rest6.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "34.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "34.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "35.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "35.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "36.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "36.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "37.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "37.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "38.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "38.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "39.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "39.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "40.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "40.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "41.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "41.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "42.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "42.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "43.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "43.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "44.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "44.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "floraphonic-near-miss-swing-whoosh-15-233438.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "floraphonic-near-miss-swing-whoosh-15-233438.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "gam.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gam.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gam3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gam3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gam2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gam2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lab.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lab.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lab2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lab2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lab3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lab3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "45.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "45.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "46.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "46.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "47.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "47.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "48.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "48.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "49.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "49.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "50.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "50.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "51.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "51.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "52.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "52.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "53.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "53.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "54.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "54.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "55.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "55.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "56.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "56.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "57.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "57.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "58.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "58.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "0.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "59.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "59.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "60.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "60.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "61.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "61.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "62.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "62.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "63.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "63.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "64.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "64.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "eee.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "eee.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "eee2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "eee2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "br1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "br1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "br2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "br2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lolog1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lolog1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Treehitbox.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Treehitbox.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "logs2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "logs2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "logs.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "logs.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "logs3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "logs3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "john_lumber_house.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "john_lumber_house.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Untitled408_20261127195007.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Untitled408_20261127195007.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -3164,10 +3590,11 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 0.19493356089074051,
+        "zoomFactor": 0.3660536236093496,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [
         {
@@ -3178,6 +3605,119 @@
             },
             {
               "name": "Tree"
+            },
+            {
+              "name": "Tree2"
+            },
+            {
+              "name": "Rock"
+            },
+            {
+              "name": "Rock2"
+            },
+            {
+              "name": "Rock3"
+            },
+            {
+              "name": "Rock4"
+            },
+            {
+              "name": "Rock5"
+            },
+            {
+              "name": "Rock7"
+            },
+            {
+              "name": "Rock6"
+            },
+            {
+              "name": "Brocolitree"
+            },
+            {
+              "name": "Brocolitree2"
+            },
+            {
+              "name": "House"
+            }
+          ]
+        },
+        {
+          "name": "collision",
+          "objects": [
+            {
+              "name": "InvisibleWall"
+            },
+            {
+              "name": "Rock"
+            },
+            {
+              "name": "Rock2"
+            },
+            {
+              "name": "Rock3"
+            },
+            {
+              "name": "Rock4"
+            },
+            {
+              "name": "Rock5"
+            },
+            {
+              "name": "Rock6"
+            },
+            {
+              "name": "Rock7"
+            },
+            {
+              "name": "Treehitbox"
+            },
+            {
+              "name": "House"
+            }
+          ]
+        },
+        {
+          "name": "AnnaPeut_box",
+          "objects": [
+            {
+              "name": "DialogueBox"
+            },
+            {
+              "name": "Anna_name"
+            },
+            {
+              "name": "NPCtext"
+            },
+            {
+              "name": "Sell"
+            },
+            {
+              "name": "GoodBye"
+            },
+            {
+              "name": "Hello"
+            }
+          ]
+        },
+        {
+          "name": "hitboxing",
+          "objects": [
+            {
+              "name": "Zone"
+            },
+            {
+              "name": "Needle"
+            },
+            {
+              "name": "Skillbar"
+            }
+          ]
+        },
+        {
+          "name": "treestump",
+          "objects": [
+            {
+              "name": "Brocolitree2"
             },
             {
               "name": "Tree2"
@@ -3211,6 +3751,12 @@
           "value": true
         },
         {
+          "name": "Treecooldown2",
+          "persistentUuid": "dc89a8a4-89c0-4475-a079-8df2ebfcb3c4",
+          "type": "boolean",
+          "value": true
+        },
+        {
           "name": "Itemdrop",
           "persistentUuid": "e4b15504-5b0d-4e7f-be87-f692964d9051",
           "type": "number",
@@ -3223,8 +3769,20 @@
           "value": 0
         },
         {
+          "name": "TreeX2",
+          "persistentUuid": "f85b48b7-e6e5-42bd-b9b9-b96797be0ffd",
+          "type": "number",
+          "value": 0
+        },
+        {
           "name": "TreeY",
           "persistentUuid": "3dfe5923-6b78-4f01-b037-b40fa762428e",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "TreeY2",
+          "persistentUuid": "0a72d6fd-45c9-4797-9278-fc87ad4e2744",
           "type": "number",
           "value": 0
         },
@@ -3237,6 +3795,84 @@
         {
           "name": "LogScoreVar",
           "persistentUuid": "f19634bc-a11e-44d8-9b9f-3b93d51202e1",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "sold",
+          "persistentUuid": "b6fe91a9-1124-40b9-a1a1-8385cca177b0",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Zonespeed",
+          "persistentUuid": "cbfa3dea-ca0e-42be-8fed-77395c0877d6",
+          "type": "number",
+          "value": 600
+        },
+        {
+          "name": "Zonedirection",
+          "persistentUuid": "bf7d59fd-fd15-4cf8-ad79-0f88a4b973ce",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "Zonehits",
+          "persistentUuid": "266a41b0-8dc1-4885-8a75-6e449eb1b7f0",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Zonepos",
+          "persistentUuid": "8bc9e1ec-a0e2-4935-b822-8e9f06db9cb6",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Zonepreviouspos",
+          "persistentUuid": "4a87730f-bc25-44fa-8b1c-4337ba852465",
+          "type": "number",
+          "value": -9999
+        },
+        {
+          "name": "Zonenewpos",
+          "persistentUuid": "da0ee411-b848-4750-b7f1-aeb423e8a9e3",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "activetree",
+          "persistentUuid": "a9958994-ac10-45db-84ee-dbca76d31ba9",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "walking_anim",
+          "persistentUuid": "8ea0f3b6-b24d-428a-888e-ab1d69966a5e",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "name": "coinsamount",
+          "persistentUuid": "c3c87ff5-44e8-45e2-895b-a42f5ae44560",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Treehitbox2",
+          "persistentUuid": "04257432-c5da-4d50-8a97-558049c91585",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "LogScoreVar2",
+          "persistentUuid": "8e959ebb-3ee1-4b2f-b8b6-e2861b8c2ffa",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "coinsamount2",
+          "persistentUuid": "59508565-50d6-4b3e-b4d2-14e2f3b5f4dc",
           "type": "number",
           "value": 0
         }
@@ -5289,8 +5925,8 @@
           "name": "Player",
           "persistentUuid": "14163e4f-7d8a-4072-a501-9335f561ab18",
           "width": 95,
-          "x": 3346,
-          "y": -1120,
+          "x": 3757,
+          "y": -854,
           "zOrder": 53,
           "numberProperties": [],
           "stringProperties": [],
@@ -11186,78 +11822,10 @@
           "keepRatio": true,
           "layer": "",
           "name": "Tree",
-          "persistentUuid": "9c8ad2d9-43b2-4504-8aec-122e5d15bf85",
-          "width": 181,
-          "x": 3399,
-          "y": -1104,
-          "zOrder": 3,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
-          "persistentUuid": "cdc046b6-28f4-4eca-9e01-8b91fac07ec6",
-          "width": 181,
-          "x": 3164,
-          "y": -1813,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
-          "persistentUuid": "2fafe28b-68ee-49f3-88f0-010130961828",
-          "width": 181,
-          "x": 3482,
-          "y": -1920,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
-          "persistentUuid": "198982f3-2675-4e82-b1fc-598d506c47fe",
-          "width": 181,
-          "x": 3802,
-          "y": -1008,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
           "persistentUuid": "c7458829-e8c5-4e81-86ac-95bab4d0118c",
           "width": 181,
-          "x": 2705,
-          "y": -1973,
+          "x": 2711,
+          "y": -1809,
           "zOrder": 54,
           "numberProperties": [],
           "stringProperties": [],
@@ -11306,8 +11874,8 @@
           "name": "Logcount",
           "persistentUuid": "4108ccc8-eb6e-4fbf-9349-5c06eb10985b",
           "width": 0,
-          "x": 242,
-          "y": 14,
+          "x": 1438,
+          "y": 116,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -11374,8 +11942,8 @@
           "name": "Tree",
           "persistentUuid": "64b93912-55fe-4a72-9c3c-a0dee90f50ac",
           "width": 181,
-          "x": 2622,
-          "y": -1733,
+          "x": 2267,
+          "y": -1628,
           "zOrder": 54,
           "numberProperties": [],
           "stringProperties": [],
@@ -11391,8 +11959,8 @@
           "name": "Tree",
           "persistentUuid": "be861fef-55a6-4e74-9e63-d46bcccf8e5e",
           "width": 181,
-          "x": 5258,
-          "y": -1984,
+          "x": 5348,
+          "y": -1921,
           "zOrder": 54,
           "numberProperties": [],
           "stringProperties": [],
@@ -11410,23 +11978,6 @@
           "width": 181,
           "x": 3732,
           "y": -1552,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
-          "persistentUuid": "1e306cbf-7f3d-41aa-827a-6134bc5d3703",
-          "width": 181,
-          "x": 3926,
-          "y": -1365,
           "zOrder": 54,
           "numberProperties": [],
           "stringProperties": [],
@@ -11512,23 +12063,6 @@
           "width": 181,
           "x": 3497,
           "y": -1397,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
-          "persistentUuid": "850b08d2-e694-4a27-bd02-c9e2ebd53995",
-          "width": 181,
-          "x": 3025,
-          "y": -1477,
           "zOrder": 54,
           "numberProperties": [],
           "stringProperties": [],
@@ -11678,23 +12212,6 @@
           "keepRatio": true,
           "layer": "",
           "name": "Tree",
-          "persistentUuid": "c4737265-6c7a-4870-af62-a6a0cfee0fcc",
-          "width": 181,
-          "x": 5147,
-          "y": -3349,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
           "persistentUuid": "4c690899-02c9-45f8-b72a-753c484df65e",
           "width": 181,
           "x": 5522,
@@ -11746,44 +12263,10 @@
           "keepRatio": true,
           "layer": "",
           "name": "Tree",
-          "persistentUuid": "b84519c9-2cda-46f9-b680-ea27b7b7ea47",
-          "width": 181,
-          "x": 5730,
-          "y": -2672,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
           "persistentUuid": "23ad78ad-0c6a-4abf-9827-ee84e01c2936",
           "width": 181,
           "x": 5425,
           "y": -2304,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
-          "persistentUuid": "a3d22e95-c1ec-496e-b826-298db55f23a8",
-          "width": 181,
-          "x": 5189,
-          "y": -2213,
           "zOrder": 54,
           "numberProperties": [],
           "stringProperties": [],
@@ -11833,8 +12316,8 @@
           "name": "Tree",
           "persistentUuid": "f81e43e0-9ca8-4f68-8115-581bca9a3dee",
           "width": 181,
-          "x": 4342,
-          "y": -2864,
+          "x": 4515,
+          "y": -2753,
           "zOrder": 54,
           "numberProperties": [],
           "stringProperties": [],
@@ -11886,23 +12369,6 @@
           "width": 181,
           "x": 5467,
           "y": -2832,
-          "zOrder": 54,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 4,
-          "height": 181,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tree",
-          "persistentUuid": "8ff5846e-a7ee-4c91-a683-9aeaca6d5240",
-          "width": 181,
-          "x": 4453,
-          "y": -2096,
           "zOrder": 54,
           "numberProperties": [],
           "stringProperties": [],
@@ -12004,7 +12470,7 @@
           "persistentUuid": "74f169c0-f2bb-47de-be90-68b1a23f1afe",
           "width": 998,
           "x": 4688,
-          "y": -1432,
+          "y": -1435,
           "zOrder": 51,
           "numberProperties": [],
           "stringProperties": [],
@@ -12179,11 +12645,1181 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 128,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock",
+          "persistentUuid": "4aff8b1a-9554-49ff-9b9c-d0bc1fd5645d",
+          "width": 138,
+          "x": 4116,
+          "y": -1227,
+          "zOrder": 103,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "c5f257f1-0576-4a4c-b09f-983354b88d07",
+          "width": 77,
+          "x": 6037,
+          "y": -2512,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 148,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock4",
+          "persistentUuid": "f969d49c-ed99-403d-8861-73691835bcd5",
+          "width": 121,
+          "x": 5413,
+          "y": -2078,
+          "zOrder": 106,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock6",
+          "persistentUuid": "556b1cde-39e6-4142-b003-d87f43979c9a",
+          "width": 71,
+          "x": 3159,
+          "y": -1376,
+          "zOrder": 108,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 110,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock7",
+          "persistentUuid": "27a72ebf-9f61-495e-abc6-54e9080ab21b",
+          "width": 97,
+          "x": 2463,
+          "y": -1616,
+          "zOrder": 109,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 53,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock5",
+          "persistentUuid": "aa8dd371-2186-4f39-bf39-3a7a5fca507e",
+          "width": 111,
+          "x": 3523,
+          "y": -2224,
+          "zOrder": 110,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 2,
+          "height": 284,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Grass",
+          "persistentUuid": "e61f09ff-8163-460f-ba67-05209044bc2e",
+          "width": 246,
+          "x": 4995,
+          "y": -1436,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 2,
+          "height": 284,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Grass",
+          "persistentUuid": "eadd1178-946d-41d3-a28f-a5e4e6b7ace6",
+          "width": 246,
+          "x": 5106,
+          "y": -1372,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 2,
+          "height": 284,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Grass",
+          "persistentUuid": "90d4ed4f-19f1-454e-a23e-0b068d2dff57",
+          "width": 246,
+          "x": 4860,
+          "y": -1372,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 2,
+          "height": 284,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Grass",
+          "persistentUuid": "05d887ee-9a51-4c14-9abe-7dec7bb17d3f",
+          "width": 246,
+          "x": 4981,
+          "y": -1301,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 128,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock",
+          "persistentUuid": "daa2d6f7-0b6a-4b97-85d2-b3295cded5de",
+          "width": 138,
+          "x": 3534,
+          "y": -1739,
+          "zOrder": 103,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 128,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock",
+          "persistentUuid": "1b0c7112-c41f-4ed8-9b9d-d5e48039fa13",
+          "width": 138,
+          "x": 5198,
+          "y": -2907,
+          "zOrder": 103,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 148,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock4",
+          "persistentUuid": "40f9d20c-271c-414f-8d45-afba40cebf7e",
+          "width": 121,
+          "x": 4376,
+          "y": -2350,
+          "zOrder": 106,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 110,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock7",
+          "persistentUuid": "cddc971c-62d0-4f86-9e62-7c7add02343e",
+          "width": 97,
+          "x": 5016,
+          "y": -1648,
+          "zOrder": 109,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 110,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock7",
+          "persistentUuid": "bfd5ed8d-58ac-44e8-b502-3595241d3154",
+          "width": 97,
+          "x": 5100,
+          "y": -3200,
+          "zOrder": 109,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "14c1aaaf-26cc-4e5e-9767-db432b2450f2",
+          "width": 77,
+          "x": 3955,
+          "y": -1728,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "bd613055-c252-4cde-96d3-96b7c427f49a",
+          "width": 77,
+          "x": 3955,
+          "y": -2240,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "521858c2-712c-4942-a559-bd395445914a",
+          "width": 77,
+          "x": 2895,
+          "y": -1840,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "56e632f2-a352-4c91-bd87-f87eb10acca2",
+          "width": 77,
+          "x": 6058,
+          "y": -3088,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "2dd0b860-2722-4e92-ab55-c8dfdbc5028b",
+          "width": 77,
+          "x": 6370,
+          "y": -2352,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 53,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock5",
+          "persistentUuid": "afefe15c-174d-4b54-917b-d4a845765438",
+          "width": 111,
+          "x": 4966,
+          "y": -2043,
+          "zOrder": 110,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 53,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock5",
+          "persistentUuid": "3f298c71-be63-4580-adf0-e1f941efc529",
+          "width": 111,
+          "x": 4660,
+          "y": -2912,
+          "zOrder": 110,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 40,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock5",
+          "persistentUuid": "f7e29375-423c-450c-bc3e-134cf0db63fa",
+          "width": 84,
+          "x": 4425,
+          "y": -1976,
+          "zOrder": 110,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 110,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock7",
+          "persistentUuid": "7a288902-70e0-44f3-9f12-2e18bbfbd14c",
+          "width": 97,
+          "x": 4128,
+          "y": -2672,
+          "zOrder": 109,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "28da1c00-5175-425b-9c6e-f81266c9eb07",
+          "width": 77,
+          "x": 5315,
+          "y": -2864,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "6bc9efc3-2628-4ae5-a6c4-d2a042f0edaf",
+          "width": 77,
+          "x": 3644,
+          "y": -1824,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 53,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock5",
+          "persistentUuid": "9aa0d440-0da1-40f5-ad47-ddbb4f697c6a",
+          "width": 111,
+          "x": 2995,
+          "y": -1728,
+          "zOrder": 110,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "debfd8b8-1b38-4935-890c-62990532e806",
+          "width": 77,
+          "x": 4754,
+          "y": -1568,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "769ad049-0e35-4510-b116-b7ec4c040dee",
+          "width": 58,
+          "x": 4640,
+          "y": -1984,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "0d88f4e1-f7e6-459f-895c-1373b1f36506",
+          "width": 58,
+          "x": 3716,
+          "y": -1408,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 32,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "7901d786-f092-4959-8707-424ab96d87c1",
+          "width": 39,
+          "x": 4625,
+          "y": -1408,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 32,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "ab2d73c8-6984-43c2-8f38-2eba9de1caa9",
+          "width": 39,
+          "x": 4986,
+          "y": -2544,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 2,
+          "height": 68,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "3fc32164-dac3-4b46-b4d7-0be19d2a28d0",
+          "width": 83,
+          "x": 7060,
+          "y": -2624,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 223,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock3",
+          "persistentUuid": "39ccc415-8fec-4e80-afe1-1798d5a27a57",
+          "width": 167,
+          "x": 4164,
+          "y": -1554,
+          "zOrder": 111,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 223,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock3",
+          "persistentUuid": "232ab583-cf9b-4c6f-a278-bf02c32d5ff6",
+          "width": 167,
+          "x": 6828,
+          "y": -2578,
+          "zOrder": 111,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 128,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock",
+          "persistentUuid": "c9cc426e-3da4-46fe-870d-522dde90bd00",
+          "width": 138,
+          "x": 5531,
+          "y": -2523,
+          "zOrder": 103,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "04bbffcc-4bff-46e0-9013-c1b53ba4adb9",
+          "width": 77,
+          "x": 5614,
+          "y": -2384,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 40,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock5",
+          "persistentUuid": "ad54e461-a399-44bd-b940-c79bc16ad9cc",
+          "width": 84,
+          "x": 2705,
+          "y": -1336,
+          "zOrder": 110,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "Sell",
+          "persistentUuid": "e9b7664e-f8af-44c0-be21-c7fb7a53bef2",
+          "width": 0,
+          "x": 1166,
+          "y": 1024,
+          "zOrder": 112,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "Skillbar",
+          "persistentUuid": "030ea9a6-79db-4e1f-a7ca-c37814638b68",
+          "width": 897,
+          "x": 444,
+          "y": 896,
+          "zOrder": 113,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 272,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "Needle",
+          "persistentUuid": "eacbea3f-7466-402e-a363-28e2b2a44a03",
+          "width": 36,
+          "x": 1777,
+          "y": 640,
+          "zOrder": 114,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "Zone",
+          "persistentUuid": "190b7dc2-60ee-4b0b-95aa-ffe30ff943e5",
+          "width": 250,
+          "x": 508,
+          "y": 896,
+          "zOrder": 115,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "Coins",
+          "persistentUuid": "b188fe83-d678-4456-9f84-592e82c60bd6",
+          "width": 0,
+          "x": 250,
+          "y": 16,
+          "zOrder": 116,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "8e1dedb6-0d9a-4764-beff-6f89d874ab47",
+          "width": 256,
+          "x": 3038,
+          "y": -1480,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "2df96e15-bedc-4c90-81e7-30a94b9e5203",
+          "width": 256,
+          "x": 4370,
+          "y": -2056,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "53ff8aa2-8587-49fd-942b-176480c0849f",
+          "width": 256,
+          "x": 3350,
+          "y": -1896,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "83f1a960-a63c-4abd-b573-6030b3a4e567",
+          "width": 256,
+          "x": 5758,
+          "y": -2632,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "e3491ba3-6852-431d-a5c4-5a66801cce65",
+          "width": 256,
+          "x": 5009,
+          "y": -2488,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "d2809491-13a6-40e2-8702-14b1ca497dcd",
+          "width": 256,
+          "x": 6174,
+          "y": -2296,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "f3286a9b-9240-41aa-801d-567e1689db13",
+          "width": 256,
+          "x": 4703,
+          "y": -1320,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "7167af52-bf19-4170-815f-c4434fead747",
+          "width": 256,
+          "x": 3905,
+          "y": -1384,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "d042af25-fd51-425c-84a9-764fa85344cc",
+          "width": 256,
+          "x": 4121,
+          "y": -2392,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "dc1d659a-ec39-441b-a022-63765a97988a",
+          "width": 256,
+          "x": 5591,
+          "y": -3176,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 256,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Brocolitree",
+          "persistentUuid": "bc47b258-b184-4a8a-8ab3-b68bbe5fc856",
+          "width": 256,
+          "x": 5147,
+          "y": -2088,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 140,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "LogIcon",
+          "persistentUuid": "b26029f5-f3c6-4016-8d14-05500da915e3",
+          "width": 165,
+          "x": 1445,
+          "y": 20,
+          "zOrder": 118,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 140,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "LogIcon2",
+          "persistentUuid": "4f4566c4-e10a-460a-81f8-a3a8ead14b1d",
+          "width": 165,
+          "x": 1639,
+          "y": 16,
+          "zOrder": 119,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "Logcount2",
+          "persistentUuid": "28a09956-7cd8-4d96-b6d4-c38796b753a6",
+          "width": 0,
+          "x": 1608,
+          "y": 121,
+          "zOrder": 120,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 368,
+          "keepRatio": true,
+          "layer": "",
+          "name": "House",
+          "persistentUuid": "fe21b809-45b2-48af-b4ee-6119ac90d876",
+          "width": 368,
+          "x": 3752,
+          "y": -923,
+          "zOrder": 121,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 4,
+          "height": 181,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Tree",
+          "persistentUuid": "81fb3da9-723c-409e-b6c3-bc991b92ffdd",
+          "width": 181,
+          "x": 3294,
+          "y": -1057,
+          "zOrder": 54,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "158c0dff-257e-41f5-8726-9b4e9261d01f",
+          "width": 77,
+          "x": 3616,
+          "y": -1200,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Rock2",
+          "persistentUuid": "4e1685fd-2864-4cc5-b2fa-37c73f0fe42a",
+          "width": 58,
+          "x": 3965,
+          "y": -1104,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 4,
+          "height": 181,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Tree",
+          "persistentUuid": "e949bf06-4d2a-4fb6-91ca-dee41373ea1c",
+          "width": 181,
+          "x": 3891,
+          "y": -1201,
+          "zOrder": 54,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 94,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Fir",
+          "persistentUuid": "18a446df-1155-4273-8d3a-d59fcd59ea1a",
+          "width": 71,
+          "x": 3358,
+          "y": -1360,
+          "zOrder": 122,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 150,
+          "customSize": true,
+          "depth": 20,
+          "height": 499,
+          "keepRatio": true,
+          "layer": "",
+          "name": "InvisibleWall",
+          "persistentUuid": "23c3812f-8bd1-49c9-ba90-c39f57c5c7d0",
+          "width": 998,
+          "x": 1862,
+          "y": -2360,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 150,
+          "customSize": true,
+          "depth": 20,
+          "height": 499,
+          "keepRatio": true,
+          "layer": "",
+          "name": "InvisibleWall",
+          "persistentUuid": "218ca082-e663-4376-bec7-8ccf1b1d3030",
+          "width": 998,
+          "x": 2718,
+          "y": -2859,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 150,
+          "customSize": true,
+          "depth": 20,
+          "height": 499,
+          "keepRatio": true,
+          "layer": "",
+          "name": "InvisibleWall",
+          "persistentUuid": "d9b12409-611b-421e-988b-4020c0ba5552",
+          "width": 998,
+          "x": 3582,
+          "y": -3355,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 150,
+          "customSize": true,
+          "depth": 20,
+          "height": 499,
+          "keepRatio": true,
+          "layer": "",
+          "name": "InvisibleWall",
+          "persistentUuid": "06bb0621-736d-4df6-ba18-806f0a63e63b",
+          "width": 998,
+          "x": 4439,
+          "y": -3851,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": -150,
+          "customSize": true,
+          "depth": 20,
+          "height": 499,
+          "keepRatio": true,
+          "layer": "",
+          "name": "InvisibleWall",
+          "persistentUuid": "be6e66d5-5b5e-4e1c-8049-4f4e5379638d",
+          "width": 998,
+          "x": 5549,
+          "y": -3851,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": -150,
+          "customSize": true,
+          "depth": 20,
+          "height": 499,
+          "keepRatio": true,
+          "layer": "",
+          "name": "InvisibleWall",
+          "persistentUuid": "fcece278-1beb-4698-aded-984b14237346",
+          "width": 998,
+          "x": 6409,
+          "y": -3355,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
         {
-          "adaptCollisionMaskAutomatically": true,
+          "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "Player",
           "persistentUuid": "e2065a69-d1f1-458b-88c2-97ac5015c4e1",
@@ -12288,12 +13924,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12320,7 +13956,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "21.png",
+                      "image": "34.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12336,12 +13972,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12356,7 +13992,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "33.png",
+                      "image": "stand.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12372,12 +14008,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12392,7 +14028,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "22.png",
+                      "image": "35.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12408,12 +14044,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12441,7 +14077,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "29.png",
+                      "image": "36.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12457,12 +14093,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12477,7 +14113,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "30.png",
+                      "image": "37.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12493,12 +14129,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12513,7 +14149,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "lefe.png",
+                      "image": "38.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12529,12 +14165,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12561,7 +14197,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "31.png",
+                      "image": "39.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12577,12 +14213,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12597,7 +14233,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "32.png",
+                      "image": "40.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12613,12 +14249,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12633,7 +14269,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "rere.png",
+                      "image": "41.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12649,12 +14285,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12681,7 +14317,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "26.png",
+                      "image": "42.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12697,12 +14333,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12717,7 +14353,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "27.png",
+                      "image": "43.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12733,12 +14369,12 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
                           },
                           {
-                            "x": 734,
-                            "y": 24
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12753,7 +14389,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "28.png",
+                      "image": "44.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -12769,12 +14405,132 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 268,
-                            "y": 24
+                            "x": 267,
+                            "y": 253
+                          },
+                          {
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
-                            "y": 24
+                            "y": 949
+                          },
+                          {
+                            "x": 268,
+                            "y": 949
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Tree",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.3,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "lab.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 525.5,
+                        "y": 942.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 518,
+                        "y": 513
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 267,
+                            "y": 253
+                          },
+                          {
+                            "x": 729,
+                            "y": 251.5
+                          },
+                          {
+                            "x": 734,
+                            "y": 949
+                          },
+                          {
+                            "x": 268,
+                            "y": 949
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "lab2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 525.5,
+                        "y": 942.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 518,
+                        "y": 513
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 267,
+                            "y": 253
+                          },
+                          {
+                            "x": 729,
+                            "y": 251.5
+                          },
+                          {
+                            "x": 734,
+                            "y": 949
+                          },
+                          {
+                            "x": 268,
+                            "y": 949
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "lab3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 525.5,
+                        "y": 942.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 518,
+                        "y": 513
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 267,
+                            "y": 253
+                          },
+                          {
+                            "x": 729,
+                            "y": 251.5
                           },
                           {
                             "x": 734,
@@ -12978,7 +14734,7 @@
           ]
         },
         {
-          "adaptCollisionMaskAutomatically": true,
+          "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "Tree",
           "persistentUuid": "a1f5a98a-1ad1-4fc5-8668-255d2d1f4126",
@@ -13021,20 +14777,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -13069,20 +14825,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -13117,20 +14873,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -13166,20 +14922,56 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "58.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 495,
+                        "y": 995
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 495,
+                        "y": 995
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 520.5,
+                            "y": 607
+                          },
+                          {
+                            "x": 552.5,
+                            "y": 834.5
+                          },
+                          {
+                            "x": 444.5,
+                            "y": 846
+                          },
+                          {
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -13202,56 +14994,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "15.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 495,
-                        "y": 995
-                      },
-                      "centerPoint": {
-                        "automatic": false,
-                        "name": "centre",
-                        "x": 495,
-                        "y": 995
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 19,
-                            "y": 30
-                          },
-                          {
-                            "x": 938,
-                            "y": 30
-                          },
-                          {
-                            "x": 938,
-                            "y": 1000
-                          },
-                          {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -13274,20 +15030,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -13310,20 +15066,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -13346,20 +15102,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -13382,20 +15138,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 19,
-                            "y": 30
+                            "x": 520.5,
+                            "y": 607
                           },
                           {
-                            "x": 938,
-                            "y": 30
+                            "x": 552.5,
+                            "y": 834.5
                           },
                           {
-                            "x": 938,
-                            "y": 1000
+                            "x": 444.5,
+                            "y": 846
                           },
                           {
-                            "x": 19,
-                            "y": 1000
+                            "x": 442,
+                            "y": 608
                           }
                         ]
                       ]
@@ -14067,7 +15823,7 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Log count: 0",
+          "string": "0",
           "font": "Drybrush.otf",
           "textAlignment": "left",
           "characterSize": 30,
@@ -14090,7 +15846,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Log count: 0",
+            "text": "0",
             "font": "Drybrush.otf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -14142,6 +15898,1773 @@
             "lineHeight": 0,
             "color": "29;32;59"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Rock",
+          "persistentUuid": "b3b21c7f-6eb9-48f3-9415-88880f886422",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 392.5,
+                        "y": 710.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 390.5,
+                        "y": 731
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 85.5,
+                            "y": 313
+                          },
+                          {
+                            "x": 136.5,
+                            "y": 289.5
+                          },
+                          {
+                            "x": 705,
+                            "y": 358.5
+                          },
+                          {
+                            "x": 742.5,
+                            "y": 382
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Rock2",
+          "persistentUuid": "4fb9127a-88b3-4b97-acc8-15bde0ca7d09",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 232.5,
+                        "y": 409.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 234.5,
+                        "y": 407.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 367.5,
+                            "y": 123.5
+                          },
+                          {
+                            "x": 395.5,
+                            "y": 136.5
+                          },
+                          {
+                            "x": 44.5,
+                            "y": 150.5
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Rock3",
+          "persistentUuid": "121df398-6ddf-45be-bf96-1fc6a57fb296",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "7.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 287.5,
+                        "y": 751
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 286.5,
+                        "y": 755
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 139.5,
+                            "y": 403
+                          },
+                          {
+                            "x": 368.5,
+                            "y": 395
+                          },
+                          {
+                            "x": 525.5,
+                            "y": 606
+                          },
+                          {
+                            "x": 42.5,
+                            "y": 558
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Rock4",
+          "persistentUuid": "4777da6b-892c-4e15-858d-7708698e508a",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "8.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 630,
+                        "y": 1625.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 633.5,
+                        "y": 1624
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 30.5,
+                            "y": 939.5
+                          },
+                          {
+                            "x": 1138,
+                            "y": 913.5
+                          },
+                          {
+                            "x": 1261,
+                            "y": 996.5
+                          },
+                          {
+                            "x": 9.5,
+                            "y": 1072.5
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Rock5",
+          "persistentUuid": "fe1732c6-8993-4021-b2c6-0d6accc865db",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "9.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 293.5,
+                        "y": 289
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 294.5,
+                        "y": 292
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 120.5,
+                            "y": 57
+                          },
+                          {
+                            "x": 501.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 531.5,
+                            "y": 58
+                          },
+                          {
+                            "x": 215.5,
+                            "y": 62
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Rock6",
+          "persistentUuid": "a8e7f3ae-7063-44e6-a5aa-d1da13428860",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "24.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 165,
+                        "y": 312
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 165.5,
+                        "y": 311.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 46.5,
+                            "y": 78.5
+                          },
+                          {
+                            "x": 272,
+                            "y": 58.5
+                          },
+                          {
+                            "x": 275.5,
+                            "y": 66.5
+                          },
+                          {
+                            "x": 32.5,
+                            "y": 96
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Rock7",
+          "persistentUuid": "a5c15888-674f-4087-a325-5a8ede540d69",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "25.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 114,
+                        "y": 253.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 115,
+                        "y": 252.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 22.5,
+                            "y": 139.5
+                          },
+                          {
+                            "x": 170,
+                            "y": 130.5
+                          },
+                          {
+                            "x": 187,
+                            "y": 138.5
+                          },
+                          {
+                            "x": 20,
+                            "y": 145.5
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Sell",
+          "persistentUuid": "c39b4f82-fbed-4ec8-ab37-cb209c6f791d",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Sell logs",
+          "font": "Drybrush.otf",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "b": 49,
+            "g": 25,
+            "r": 23
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Sell logs",
+            "font": "Drybrush.otf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "23;25;49"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Skillbar",
+          "persistentUuid": "c97ae4cb-236b-452f-8051-82e762ff50ea",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "NewSprite",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite3",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 64
+                          },
+                          {
+                            "x": 0,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Needle",
+          "persistentUuid": "e2d4f6a3-4833-4832-958a-f164a6d39f9d",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "NewSprite",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite4",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 64
+                          },
+                          {
+                            "x": 0,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Zone",
+          "persistentUuid": "117300b1-f6a6-4ca4-ba06-168e6bdc4759",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "NewSprite",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite5",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 64
+                          },
+                          {
+                            "x": 0,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Coins",
+          "persistentUuid": "9cf5b3e3-8afc-482e-a0b3-398ca21ec923",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Coins: 0",
+          "font": "Drybrush.otf",
+          "textAlignment": "left",
+          "characterSize": 30,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Coins: 0",
+            "font": "Drybrush.otf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "0;0;0"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Brocolitree",
+          "persistentUuid": "38655297-ecae-4ab8-bda6-37703d28f136",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Dropping",
+              "persistentUuid": "af952b1d-0403-49f9-8c29-f1d12a90f197",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "45.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "br1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "br2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "9",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "eee2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "59.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "60.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "61.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "64.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "63.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 511.5,
+                        "y": 967
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 515.5,
+                        "y": 969.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 482,
+                            "y": 637.5
+                          },
+                          {
+                            "x": 522,
+                            "y": 652
+                          },
+                          {
+                            "x": 549,
+                            "y": 829.5
+                          },
+                          {
+                            "x": 510.5,
+                            "y": 828
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Brocolitree2",
+          "persistentUuid": "bfcd1c66-fe1d-4b8b-bcc9-44fea090ff85",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "52.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 528.5,
+                        "y": 977.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 528.5,
+                        "y": 978.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 414,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 982
+                          },
+                          {
+                            "x": 414,
+                            "y": 982
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Growing",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 1.2,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "54.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 528.5,
+                        "y": 977.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 528.5,
+                        "y": 978.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 414,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 982
+                          },
+                          {
+                            "x": 414,
+                            "y": 982
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "55.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 528.5,
+                        "y": 977.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 528.5,
+                        "y": 978.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 414,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 982
+                          },
+                          {
+                            "x": 414,
+                            "y": 982
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "56.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 528.5,
+                        "y": 977.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 528.5,
+                        "y": 978.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 414,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 982
+                          },
+                          {
+                            "x": 414,
+                            "y": 982
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "57.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 528.5,
+                        "y": 977.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 528.5,
+                        "y": 978.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 414,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 764
+                          },
+                          {
+                            "x": 642,
+                            "y": 982
+                          },
+                          {
+                            "x": 414,
+                            "y": 982
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Log2",
+          "persistentUuid": "c16bc35b-36eb-4fda-9157-7dc3b4e378df",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "lolog1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 313.5,
+                        "y": 486.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 310.5,
+                        "y": 484.5
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 1
+                          },
+                          {
+                            "x": 576,
+                            "y": 1
+                          },
+                          {
+                            "x": 576,
+                            "y": 455
+                          },
+                          {
+                            "x": 20,
+                            "y": 455
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "NewTiledSprite",
+          "persistentUuid": "2987c4e0-693b-4f0a-b00f-b37a889efe60",
+          "texture": "",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Treehitbox",
+          "persistentUuid": "da14fbb1-8e1b-40d4-9b35-ba3a42499b10",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Treehitbox",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Treehitbox.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 0
+                          },
+                          {
+                            "x": 64,
+                            "y": 64
+                          },
+                          {
+                            "x": 0,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "LogIcon2",
+          "persistentUuid": "a3c15f79-912c-48f4-bf9d-b7dc371189a7",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "logs2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 15,
+                            "y": 8
+                          },
+                          {
+                            "x": 744,
+                            "y": 8
+                          },
+                          {
+                            "x": 744,
+                            "y": 630
+                          },
+                          {
+                            "x": 15,
+                            "y": 630
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "LogIcon",
+          "persistentUuid": "ec29b052-1f1c-4db0-83ad-ab0d497a3f1c",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "logs3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 73,
+                            "y": 46
+                          },
+                          {
+                            "x": 703,
+                            "y": 46
+                          },
+                          {
+                            "x": 703,
+                            "y": 601
+                          },
+                          {
+                            "x": 73,
+                            "y": 601
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Logcount2",
+          "persistentUuid": "07d702d0-9d6b-498a-b8aa-074b2a70224d",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "0",
+          "font": "Drybrush.otf",
+          "textAlignment": "left",
+          "characterSize": 30,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "0",
+            "font": "Drybrush.otf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 30,
+            "lineHeight": 0,
+            "color": "0;0;0"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "House",
+          "persistentUuid": "97afc210-4f6f-4c58-a3e8-40d5c0bbcec9",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "john_lumber_house.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 543.5,
+                        "y": 565.5
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 546.5,
+                        "y": 563
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 183.5,
+                            "y": 519.5
+                          },
+                          {
+                            "x": 890,
+                            "y": 527
+                          },
+                          {
+                            "x": 896.5,
+                            "y": 618.5
+                          },
+                          {
+                            "x": 372.5,
+                            "y": 622
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fir",
+          "persistentUuid": "44bfb09e-0301-4f70-a298-98803da0b4ac",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Untitled408_20261127195007.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 359,
+                            "y": 0
+                          },
+                          {
+                            "x": 1114,
+                            "y": 0
+                          },
+                          {
+                            "x": 1114,
+                            "y": 2048
+                          },
+                          {
+                            "x": 359,
+                            "y": 2048
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -14154,7 +17677,16 @@
             "objectName": "Anne"
           },
           {
+            "objectName": "Fir"
+          },
+          {
             "objectName": "Tree"
+          },
+          {
+            "objectName": "Brocolitree"
+          },
+          {
+            "objectName": "Brocolitree2"
           },
           {
             "objectName": "Tree2"
@@ -14170,6 +17702,12 @@
           },
           {
             "objectName": "Logcount"
+          },
+          {
+            "objectName": "Logcount2"
+          },
+          {
+            "objectName": "Coins"
           },
           {
             "objectName": "Treequest"
@@ -14190,13 +17728,64 @@
             "objectName": "Hello"
           },
           {
+            "objectName": "Sell"
+          },
+          {
             "objectName": "Music"
           },
           {
             "objectName": "Log"
           },
           {
+            "objectName": "Log2"
+          },
+          {
             "objectName": "Anna_name"
+          },
+          {
+            "objectName": "Rock"
+          },
+          {
+            "objectName": "Rock2"
+          },
+          {
+            "objectName": "Rock3"
+          },
+          {
+            "objectName": "Rock4"
+          },
+          {
+            "objectName": "Rock5"
+          },
+          {
+            "objectName": "Rock6"
+          },
+          {
+            "objectName": "Rock7"
+          },
+          {
+            "objectName": "Skillbar"
+          },
+          {
+            "objectName": "Needle"
+          },
+          {
+            "objectName": "Zone"
+          },
+          {
+            "objectName": "NewTiledSprite"
+          },
+          {
+            "objectName": "Treehitbox"
+          },
+          {
+            "objectName": "LogIcon2"
+          },
+          {
+            "objectName": "LogIcon"
+          },
+          {
+            "objectName": "House"
           }
         ]
       },
@@ -14242,31 +17831,7 @@
                 "value": "Hide"
               },
               "parameters": [
-                "DialogueBox"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "NPCtext"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "GoodBye"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "Hello"
+                "AnnaPeut_box"
               ]
             },
             {
@@ -14298,19 +17863,128 @@
                 "value": "Hide"
               },
               "parameters": [
-                "Anna_name"
+                "hitboxing"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "Tree",
+          "conditions": [
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "Treehitbox",
+                "Treehitbox",
+                "Tree.CenterX() -25",
+                "Tree.CenterY() -50",
+                ""
               ]
             },
             {
               "type": {
-                "value": "PlayMusic"
+                "value": "ResizableCapability::ResizableBehavior::SetHeight"
               },
               "parameters": [
-                "",
-                "lambur.mp3",
-                "yes",
-                "",
+                "Treehitbox",
+                "Resizable",
+                "=",
+                "2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetWidth"
+              },
+              "parameters": [
+                "Treehitbox",
+                "Resizable",
+                "=",
+                "45"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "Treehitbox",
+                "+",
+                "999"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "Brocolitree",
+          "conditions": [
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "Treehitbox",
+                "Treehitbox",
+                "Brocolitree.CenterX() -25",
+                "Brocolitree.CenterY() -55",
                 ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetHeight"
+              },
+              "parameters": [
+                "Treehitbox",
+                "Resizable",
+                "=",
+                "2"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetWidth"
+              },
+              "parameters": [
+                "Treehitbox",
+                "Resizable",
+                "=",
+                "45"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "Treehitbox",
+                "+",
+                "999"
               ]
             }
           ]
@@ -14325,7 +17999,7 @@
               },
               "parameters": [
                 "Player",
-                "InvisibleWall",
+                "collision",
                 ""
               ]
             },
@@ -14335,6 +18009,14 @@
               },
               "parameters": [
                 "InvisibleWall"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Treehitbox"
               ]
             }
           ]
@@ -14373,7 +18055,18 @@
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [],
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "walking_anim",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
               "actions": [
                 {
                   "type": {
@@ -14424,7 +18117,18 @@
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [],
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "walking_anim",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
               "actions": [
                 {
                   "type": {
@@ -14515,7 +18219,18 @@
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [],
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "walking_anim",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
               "actions": [
                 {
                   "type": {
@@ -14606,7 +18321,18 @@
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [],
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "walking_anim",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
               "actions": [
                 {
                   "type": {
@@ -14635,6 +18361,16 @@
                 "Player",
                 "TopDownMovement"
               ]
+            },
+            {
+              "type": {
+                "value": "BooleanVariable"
+              },
+              "parameters": [
+                "walking_anim",
+                "True",
+                ""
+              ]
             }
           ],
           "actions": [],
@@ -14652,6 +18388,461 @@
                     "Animation",
                     "=",
                     "\"Idle\""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "disabled": true,
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BooleanVariable"
+              },
+              "parameters": [
+                "Treecooldown",
+                "True",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "activetree",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Tree",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "Player",
+                "Tree",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "activetree",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Zonehits",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "hitboxing",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BooleanVariable"
+              },
+              "parameters": [
+                "Treecooldown2",
+                "True",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "Player",
+                "Brocolitree",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Brocolitree",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "walking_anim",
+                "False",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "Player",
+                "Animation",
+                "=",
+                "\"Tree\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "Treecooldown2",
+                "False",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Wait"
+              },
+              "parameters": [
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "walking_anim",
+                "True",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "axe.mp3",
+                "",
+                "50",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "Brocolitree",
+                "Animation",
+                "+",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "Treecooldown2",
+                "True",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
+              },
+              "parameters": [
+                "Brocolitree",
+                "Animation"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::Index"
+              },
+              "parameters": [
+                "Brocolitree",
+                "Animation",
+                "=",
+                "3"
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberObjectVariable"
+              },
+              "parameters": [
+                "Brocolitree",
+                "Dropping",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "axe2.mp3",
+                "",
+                "25",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "TreeScoreVar",
+                "+",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TreeScore",
+                "Text",
+                "=",
+                "\"Tree count: \" + TreeScoreVar"
+              ]
+            },
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "Brocolitree2",
+                "Brocolitree.X()",
+                "Brocolitree.Y()",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberObjectVariable"
+              },
+              "parameters": [
+                "Brocolitree",
+                "Dropping",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Itemdrop",
+                "=",
+                "RandomInRange(1, 4)"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "TreeY2",
+                "=",
+                "Brocolitree.Y()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "TreeX2",
+                "=",
+                "Brocolitree.X()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "Brocolitree2",
+                "-",
+                "10"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetWidth"
+              },
+              "parameters": [
+                "Brocolitree2",
+                "Resizable",
+                "=",
+                "256"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetHeight"
+              },
+              "parameters": [
+                "Brocolitree2",
+                "Resizable",
+                "=",
+                "256"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "Treequest"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Treequesty",
+                    "+",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Treequest",
+                    "Text",
+                    "=",
+                    "\"Trees cut: \" + Treequesty+ \"/5\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Repeat",
+              "repeatExpression": "Variable(Itemdrop)",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Log2",
+                    "Variable(TreeX2) + Brocolitree.Width()/2 - Log.Width()/2 + Random(6)-3",
+                    "Variable(TreeY2) - Brocolitree.Height()/2 + Random(Brocolitree.Height()/2)",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Brocolitree",
+                    ""
                   ]
                 }
               ]
@@ -14713,25 +18904,23 @@
           "actions": [
             {
               "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+                "value": "SetBooleanVariable"
               },
               "parameters": [
-                "Tree",
-                "Animation",
-                "+",
-                "1"
+                "walking_anim",
+                "False",
+                ""
               ]
             },
             {
               "type": {
-                "value": "PlaySound"
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "",
-                "axe.mp3",
-                "",
-                "50",
-                ""
+                "Player",
+                "Animation",
+                "=",
+                "\"Tree\""
               ]
             },
             {
@@ -14749,7 +18938,40 @@
                 "value": "Wait"
               },
               "parameters": [
-                "0.75"
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "walking_anim",
+                "True",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "axe.mp3",
+                "",
+                "50",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "Tree",
+                "Animation",
+                "+",
+                "1"
               ]
             },
             {
@@ -15028,43 +19250,7 @@
                 "value": "Show"
               },
               "parameters": [
-                "GoodBye",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Show"
-              },
-              "parameters": [
-                "DialogueBox",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Show"
-              },
-              "parameters": [
-                "NPCtext",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Show"
-              },
-              "parameters": [
-                "Hello",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Show"
-              },
-              "parameters": [
-                "Anna_name",
+                "AnnaPeut_box",
                 ""
               ]
             },
@@ -15123,6 +19309,15 @@
           "conditions": [
             {
               "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
                 "value": "IsCursorOnObject"
               },
               "parameters": [
@@ -15130,15 +19325,6 @@
                 "",
                 "",
                 ""
-              ]
-            },
-            {
-              "type": {
-                "value": "MouseButtonFromTextPressed"
-              },
-              "parameters": [
-                "",
-                "\"Left\""
               ]
             }
           ],
@@ -15158,30 +19344,6 @@
                 "value": "Hide"
               },
               "parameters": [
-                "NPCtext"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "DialogueBox"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "GoodBye"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
                 "NPCquest"
               ]
             },
@@ -15190,15 +19352,7 @@
                 "value": "Hide"
               },
               "parameters": [
-                "Anna_name"
-              ]
-            },
-            {
-              "type": {
-                "value": "Hide"
-              },
-              "parameters": [
-                "Hello"
+                "AnnaPeut_box"
               ]
             },
             {
@@ -15216,6 +19370,182 @@
               "parameters": [
                 "",
                 "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Sell",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Or"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "LogScoreVar",
+                        ">=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "LogScoreVar2",
+                        ">=",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "NPCtext",
+                    "Text",
+                    "=",
+                    "\"wow so many logs\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "coinsamount",
+                    "+",
+                    "LogScoreVar * 3 + LogScoreVar2 *4"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "LogScoreVar",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "LogScoreVar2",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Logcount",
+                    "Text",
+                    "=",
+                    "LogScoreVar"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Logcount2",
+                    "Text",
+                    "=",
+                    "LogScoreVar2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Coins",
+                    "Text",
+                    "=",
+                    "\"Coins: \" + coinsamount"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Sell"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Else",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "NPCtext",
+                    "Text",
+                    "=",
+                    "\"You don't have any logs\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Sell"
+                  ]
+                }
               ]
             }
           ]
@@ -15622,6 +19952,93 @@
                 "value": "Visible"
               },
               "parameters": [
+                "Brocolitree2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "Brocolitree2",
+                "Animation",
+                "=",
+                "\"Growing\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Wait"
+              },
+              "parameters": [
+                "5"
+              ]
+            },
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "Brocolitree2",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "Brocolitree",
+                "Brocolitree2.X()",
+                "Brocolitree2.Y()",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetWidth"
+              },
+              "parameters": [
+                "Brocolitree",
+                "Resizable",
+                "=",
+                "256"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "Brocolitree",
+                "-",
+                "10"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetHeight"
+              },
+              "parameters": [
+                "Brocolitree",
+                "Resizable",
+                "=",
+                "256"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "Visible"
+              },
+              "parameters": [
                 "Log"
               ]
             }
@@ -15655,6 +20072,53 @@
               },
               "parameters": [
                 "Log",
+                "=",
+                "11"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "Visible"
+              },
+              "parameters": [
+                "Log2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetWidth"
+              },
+              "parameters": [
+                "Log2",
+                "Resizable",
+                "=",
+                "54"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetHeight"
+              },
+              "parameters": [
+                "Log2",
+                "Resizable",
+                "=",
+                "42"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "Log2",
                 "=",
                 "11"
               ]
@@ -15708,7 +20172,7 @@
                 "Logcount",
                 "Text",
                 "=",
-                "\"Log count: \" + LogScoreVar"
+                "LogScoreVar"
               ]
             },
             {
@@ -15717,6 +20181,67 @@
               },
               "parameters": [
                 "Log",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "Player",
+                "Log2",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "LogScoreVar2",
+                "+",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "Bow_shoot.ogg",
+                "",
+                "50",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "Logcount2",
+                "Text",
+                "=",
+                "LogScoreVar2"
+              ]
+            },
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "Log2",
                 ""
               ]
             }
@@ -15754,6 +20279,365 @@
                 "Grass",
                 "=",
                 "Player.ZOrder() - 10000000000000"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Needle",
+                "=",
+                "Needle.X() + Variable(Zonespeed) * Variable(Zonedirection) * TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PosX"
+              },
+              "parameters": [
+                "Needle",
+                ">=",
+                "Skillbar.X() + Skillbar.Width()"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Zonedirection",
+                "=",
+                "-1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PosX"
+              },
+              "parameters": [
+                "Needle",
+                "<=",
+                "Skillbar.X()"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Zonedirection",
+                "=",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Zone",
+                "=",
+                "RandomInRange(\nSkillbar.X(),\nSkillbar.X() + Skillbar.Width() - Zone.Width()\n)"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Needle",
+                "=",
+                "Skillbar.X() + Skillbar.Width() - Needle.Width()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "activetree",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "PosX"
+              },
+              "parameters": [
+                "Needle",
+                "<",
+                "Zone.X()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Visible"
+              },
+              "parameters": [
+                "Zone"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "floraphonic-near-miss-swing-whoosh-15-233438.mp3",
+                "",
+                "50",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "activetree",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "PosX"
+              },
+              "parameters": [
+                "Needle",
+                ">",
+                "Zone.X() + Zone.Width()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Visible"
+              },
+              "parameters": [
+                "Zone"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "floraphonic-near-miss-swing-whoosh-15-233438.mp3",
+                "",
+                "50",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "PosX"
+              },
+              "parameters": [
+                "Needle",
+                ">=",
+                "Zone.X()"
+              ]
+            },
+            {
+              "type": {
+                "value": "PosX"
+              },
+              "parameters": [
+                "Needle",
+                "<=",
+                "Zone.X() + Zone.Width()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Visible"
+              },
+              "parameters": [
+                "Zone"
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "activetree",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Zone",
+                "=",
+                "RandomInRange(\nSkillbar.X(),\nSkillbar.X() + Skillbar.Width() - Zone.Width()\n)"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "axe.mp3",
+                "",
+                "50",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Zonehits",
+                "+",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "Tree",
+                "Animation",
+                "+",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "activetree",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Zonehits",
+                ">=",
+                "3"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "hitboxing"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "activetree",
+                "=",
+                "0"
               ]
             }
           ]
